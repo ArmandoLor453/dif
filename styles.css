@@ -1256,3 +1256,232 @@ body.saliendo {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233d0718' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'/%3E%3C/svg%3E");
   background-size: 66%;
 }
+
+/* ---------- Diseño para teléfonos ---------- */
+body {
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.35rem 0 0;
+  }
+
+  .marca {
+    align-self: center;
+  }
+
+  .marca img {
+    width: 132px;
+    height: 54px;
+  }
+
+  .menu {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0.15rem;
+    padding: 0.3rem 0.75rem calc(0.45rem + env(safe-area-inset-bottom));
+    scroll-padding-inline: 0.75rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .menu a {
+    flex: 0 0 auto;
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.86rem;
+    white-space: nowrap;
+  }
+
+  .menu a::after {
+    left: 0.8rem;
+    right: 0.8rem;
+  }
+
+  .hero {
+    min-height: 340px;
+    padding: 2.5rem 1.1rem;
+    background-image: linear-gradient(90deg, rgba(61, 7, 24, 0.96), rgba(61, 7, 24, 0.8)), url("img/hero.svg");
+    background-position: left center, left center;
+  }
+
+  .particula {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.85rem, 9vw, 2.35rem);
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .boton {
+    min-height: 44px;
+    padding: 0.75rem 1.1rem;
+  }
+
+  .contenedor {
+    padding: 2rem 1rem;
+  }
+
+  .titulo-seccion {
+    font-size: 1.55rem;
+  }
+
+  .intro {
+    margin-bottom: 1.4rem;
+  }
+
+  .tarjetas,
+  .dos-columnas,
+  .galeria,
+  .contacto-grid,
+  .subareas-grid,
+  .pagina {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tarjetas {
+    gap: 1rem;
+  }
+
+  .panel,
+  .caja {
+    padding: 1.15rem;
+  }
+
+  .banner {
+    height: 210px;
+  }
+
+  .banner-texto {
+    padding: 0 1rem;
+  }
+
+  .banner-texto h1 {
+    font-size: clamp(1.65rem, 8vw, 2.1rem);
+    line-height: 1.15;
+  }
+
+  .banner-texto p {
+    margin-top: 0.45rem;
+  }
+
+  .subarea {
+    padding: 0.9rem;
+  }
+
+  .cifras {
+    gap: 1.3rem 0.75rem;
+  }
+
+  .cifra-numero {
+    font-size: 1.85rem;
+  }
+
+  .cifra-texto {
+    font-size: 0.82rem;
+  }
+
+  .fotos-franja {
+    grid-template-columns: 1fr;
+  }
+
+  .acordeon summary {
+    min-height: 48px;
+    padding: 0.9rem;
+  }
+
+  .acordeon details > :not(summary) {
+    padding: 0 0.9rem 0.9rem;
+  }
+
+  .mapa iframe {
+    height: 230px;
+  }
+
+  .contacto-item,
+  .contacto-item a {
+    overflow-wrap: anywhere;
+  }
+
+  .redes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .redes .red {
+    min-width: 0;
+    min-height: 42px;
+    border-radius: 8px;
+  }
+
+  .redes .red-texto {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .visor {
+    padding: 3.5rem 0.8rem 1rem;
+  }
+
+  .visor img {
+    max-height: 72vh;
+  }
+
+  .subir {
+    right: 0.8rem;
+    bottom: calc(0.8rem + env(safe-area-inset-bottom));
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .redes,
+  .cifras {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 320px;
+  }
+
+  .galeria figcaption,
+  .cifra-texto {
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 600px) and (hover: none) {
+  .tarjeta:hover,
+  .subarea:hover,
+  .red:hover {
+    transform: none;
+  }
+
+  .galeria figure:hover img,
+  .foto-destacada:hover img {
+    transform: none;
+  }
+}
