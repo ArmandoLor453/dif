@@ -2,11 +2,13 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
 const FOTOS = {
   adultos: ["img/fotos/adultos.jpg", "Dos mujeres adultas mayores conversando en un parque", "Personas adultas mayores: convivencia y bienestar"],
-  ninez: ["img/fotos/ninez.jpg", "Niñas con uniforme escolar en un parque", "Niñas y niños: educación y protección"],
-  nutricion: ["img/fotos/nutricion.jpg", "Alimentos frescos con apio, camarón y limón", "Nutrición: una alimentación sana para la familia"],
-  cocina: ["img/fotos/cocina.jpg", "Frutas y verduras en una cocina", "Cocina saludable y buenos hábitos"],
+  proteccion: ["img/fotos/proteccion.jpg", "Niña jugando en un área de juegos infantiles al aire libre", "Niñas y niños: protección y bienestar"],
+  estancia: ["img/fotos/estancia.jpg", "Entrada de un jardín de niños con murales infantiles", "Estancias infantiles y jardines de niños DIF"],
+  parque: ["img/fotos/parque.jpg", "Parque ecológico de Cuautitlán", "Familias: convivencia y prevención"],
+  nutricion: ["img/fotos/nutricion.jpg", "Lechugas y zanahorias frescas en un mercado", "Nutrición: una alimentación sana para la familia"],
+  cocina: ["img/fotos/cocina.jpg", "Fresas picadas en un tazón", "Cocina saludable: fruta y verdura de temporada"],
   diabetes: ["img/fotos/diabetes.jpg", "Medidor de glucosa para personas con diabetes", "Salud: prevención y cuidado de la diabetes"],
-  rehabilitacion: ["img/fotos/rehabilitacion.jpg", "Silla de ruedas acuática en una alberca", "Rehabilitación e inclusión de personas con discapacidad"],
+  rehabilitacion: ["img/fotos/rehabilitacion.jpg", "Sala de terapia física con rampas, escaleras y barras paralelas", "Rehabilitación e inclusión de personas con discapacidad"],
   juridico: ["img/fotos/juridico.jpg", "Mazo de juez sobre un escritorio", "Asistencia jurídica y defensa de derechos"],
   finanzas: ["img/fotos/finanzas.jpg", "Calculadora sobre un escritorio", "Administración y manejo responsable de los recursos"],
   informatica: ["img/fotos/informatica.jpg", "Teclado de laptop retroiluminado", "Equipos, sistemas y soporte tecnológico"],
@@ -14,10 +16,10 @@ const FOTOS = {
 
 const FOTOS_POR_PAGINA = {
   "unidad-adultos-mayores": ["adultos"],
-  "unidad-centros-educativos": ["ninez"],
-  "unidad-prevencion-bienestar-familiar": ["ninez"],
-  "procuraduria-proteccion": ["ninez"],
-  "unidad-proteccion-derechos-vulnerables": ["ninez"],
+  "unidad-centros-educativos": ["estancia"],
+  "unidad-prevencion-bienestar-familiar": ["parque"],
+  "procuraduria-proteccion": ["proteccion"],
+  "unidad-proteccion-derechos-vulnerables": ["proteccion"],
   "unidad-servicios-nutricionales": ["nutricion", "cocina"],
   "unidad-centro-diabetes": ["diabetes"],
   "unidad-rehabilitacion-integracion-social": ["rehabilitacion"],
@@ -30,7 +32,7 @@ const FOTOS_POR_PAGINA = {
   "unidad-contabilidad": ["finanzas"],
   "procuracion-fondos": ["finanzas"],
   "unidad-informatica": ["informatica"],
-  "servicios-salud-educativos": ["diabetes", "nutricion", "ninez", "adultos"],
+  "servicios-salud-educativos": ["diabetes", "nutricion", "estancia", "adultos"],
   "consejeria-mujer-grupos-vulnerables": ["adultos", "rehabilitacion"],
 };
 
